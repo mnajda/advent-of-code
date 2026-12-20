@@ -1,0 +1,6 @@
+.vscode/
+build/
+target/
+obj/
+bin/
+.stack-work/
