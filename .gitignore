@@ -1,0 +1,14 @@
+.cache/
+.stack-work/
+.vscode/
+.zig-cache/
+_build/
+bin/
+build/
+input.txt
+input/
+node_modules/
+obj/
+project/
+target/
+zig-out/
